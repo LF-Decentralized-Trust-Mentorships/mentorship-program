@@ -48,11 +48,13 @@ Presenting at an event is one of the best ways to showcase your project. A few t
 
 ## Travel Fund
 
-A limited travel fund is available to up to **5 exceptional mentees and mentors** to attend an in-person event where they'll present their mentorship project.
+If you’re presenting your mentorship project at an in-person event, you may be eligible for travel funding. **Both mentees and mentors can apply.**
 
-- Available only at the **end of a successful mentorship**
-- An application form will be shared for review near the end of the program
-- You can start researching relevant events and discussing options with your mentor now
+- **Awards**: Up to 5 recipients
+- **Amounts**: Up to $2,000 USD for international travel; up to $1,500 USD for domestic travel
+- **Criteria**: You must be speaking specifically about your mentorship project at the event, and you must demonstrate financial need.
+
+**[Apply for travel funding here](https://forms.gle/feLKdHV7ZnBsv8D67)**
 
 ## Share Your Insights (End of Program)
 
